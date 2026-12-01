@@ -6,19 +6,21 @@ This repository documents my journey of learning **Data Structures and Algorithm
 
 The goal is to understand how different data structures and algorithms work, improve problem-solving skills, and write more efficient code through hands-on practice.
 
-## Topics Covered
+## Table of Contents
 
-- Arrays
-- Strings
-- Objects
-- Linked Lists
-- Stacks and Queues
-- Hash Tables
-- Recursion
-- Searching Algorithms
-- Sorting Algorithms
-- Trees and Graphs
-- Time and Space Complexity
+- [Arrays](./arrays/)
+- [Strings](./strings/)
+- [Objects](./objects/)
+- [Linked Lists](./linked-lists/)
+- [Stacks](./stacks/)
+- [Queues](./queues/)
+- [Hash Tables](./hash-tables/)
+- [Recursion](./recursion/)
+- [Searching Algorithms](./searching-algorithms/)
+- [Sorting Algorithms](./sorting-algorithms/)
+- [Trees](./trees/)
+- [Graphs](./graphs/)
+- [Time and Space Complexity](./time-and-space-complexity/)
 
 ## Technologies
 
