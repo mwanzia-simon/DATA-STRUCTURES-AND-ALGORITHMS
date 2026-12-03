@@ -35,7 +35,6 @@ The goal is to understand how different data structures and algorithms work, imp
 - [Notes](./Notes/)
   - [Space Complexity](./Notes/space-complexity.md)
   - [Time Complexity](./Notes/time-complexity.md)
-- [Technologies](#technologies)
 
 ## Technologies
 
