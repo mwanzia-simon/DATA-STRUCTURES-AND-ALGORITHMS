@@ -44,7 +44,3 @@ The goal is to understand how different data structures and algorithms work, imp
 ## Purpose
 
 This is a learning repository where I practice, experiment, solve problems, and document my progress as I strengthen my programming and problem-solving skills.
-
----
-
-**Learning by building. Improving through consistency.**
