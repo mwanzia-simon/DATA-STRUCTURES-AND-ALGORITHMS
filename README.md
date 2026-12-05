@@ -41,6 +41,3 @@ The goal is to understand how different data structures and algorithms work, imp
 - JavaScript
 - Node.js
 
-## Purpose
-
-This is a learning repository where I practice, experiment, solve problems, and document my progress as I strengthen my programming and problem-solving skills.
