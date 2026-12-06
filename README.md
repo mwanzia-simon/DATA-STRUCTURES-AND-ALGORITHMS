@@ -6,6 +6,12 @@ This repository documents my journey of learning **Data Structures and Algorithm
 
 The goal is to understand how different data structures and algorithms work, improve problem-solving skills, and write more efficient code through hands-on practice.
 
+## Prerequisites
+
+- **Node.js:** Install Node.js 18 or later.
+- **Basic JavaScript knowledge:** Familiarity with variables, functions, arrays, objects, loops, and classes.
+- **Optional VS Code setup:** VS Code with the JavaScript language features and Node.js debugging support provides an improved development experience.
+
 ## Installation
 
 Make sure [Node.js](https://nodejs.org/) is installed, then clone this repository:
