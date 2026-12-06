@@ -85,3 +85,13 @@ node Algorithms/Searching/binary-search.js
 - JavaScript
 - Node.js
 
+## Author
+
+**Simon Mwanzia**
+
+- GitHub: [@mwanzia-simon](https://github.com/mwanzia-simon)
+
+## License
+
+This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+
