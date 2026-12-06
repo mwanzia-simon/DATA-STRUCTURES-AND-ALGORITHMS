@@ -6,6 +6,44 @@ This repository documents my journey of learning **Data Structures and Algorithm
 
 The goal is to understand how different data structures and algorithms work, improve problem-solving skills, and write more efficient code through hands-on practice.
 
+## Installation
+
+Make sure [Node.js](https://nodejs.org/) is installed, then clone this repository:
+
+```bash
+git clone https://github.com/mwanzia-simon/DATA-STRUCTURES-AND-ALGORITHMS
+cd "DATA-STRUCTURES-AND-ALGORITHMS"
+```
+
+## How to Run the JavaScript Examples
+
+Run any JavaScript example by passing its file path to Node.js:
+
+```bash
+node Algorithms/Recursion/factorial.js
+```
+
+For example, to run the binary search implementation:
+
+```bash
+node Algorithms/Searching/binary-search.js
+```
+
+## Repository Structure
+
+- `Data-Structures/` contains implementations of common data structures.
+- `Algorithms/` contains searching, sorting, and recursion examples.
+- `Notes/` contains complexity and other reference notes.
+- `docs/images/` contains visual assets used in this README.
+
+## Learning Progress
+
+- [ ] Complete all data structure implementations
+- [ ] Complete all sorting algorithms
+- [ ] Add examples for graphs and heaps
+- [ ] Add test cases and benchmark examples
+- [ ] Add Big O explanations for every implementation
+
 ## Table of Contents
 
 - [Data Structures](./Data-Structures/)
