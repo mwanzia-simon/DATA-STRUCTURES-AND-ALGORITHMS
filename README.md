@@ -87,7 +87,7 @@ node Algorithms/Searching/binary-search.js
 
 ## Author
 
-**Simon Mwanzia**
+**Simon Makau**
 
 - GitHub: [@mwanzia-simon](https://github.com/mwanzia-simon)
 
