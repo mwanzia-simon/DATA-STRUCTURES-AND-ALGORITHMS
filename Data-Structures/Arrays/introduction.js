@@ -1,4 +1,4 @@
-const arr = [12, 35, 67, 78, 95];
+const arr = [12, 35, 67];
 console.log("\n=========================");
 console.log("ORIGINAL ARRAY");
 console.log(arr);
