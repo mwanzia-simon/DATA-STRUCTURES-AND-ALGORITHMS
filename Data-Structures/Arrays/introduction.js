@@ -9,3 +9,8 @@ console.log(arr)
 // Unshift - Inserts an element at the start of an array
 arr.unshift(15)
 console.log(arr)
+
+// Removing elements from an array
+// Pop - Removes the last element of an array
+arr.pop()
+console.log(arr)
