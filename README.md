@@ -4,7 +4,7 @@ This repository documents my journey of learning **Data Structures and Algorithm
 
 ![banner_image](./docs/images/banner_image.png)
 
-The goal is to understand how different data structures and algorithms work, improve problem-solving skills, and write more efficient code through hands-on practice.
+The goal is to understand how different data structures and algorithms work, improve problem-solving skills and write more efficient code through hands-on practice.
 
 ## Prerequisites
 
