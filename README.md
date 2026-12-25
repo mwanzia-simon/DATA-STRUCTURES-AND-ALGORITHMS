@@ -1,4 +1,4 @@
-# Data Structures and Algorithms with JavaScript.
+# Data Structures and Algorithms with JavaScript
 
 This repository documents my journey of learning **Data Structures and Algorithms (DSA)** using JavaScript
 
